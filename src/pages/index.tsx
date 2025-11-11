@@ -16,7 +16,6 @@ export default function Home() {
     <div
       className={`${geistSans.className} ${geistMono.className} flex min-h-screen items-center justify-center font-sans`}
     >
-      <Header />
     </div>
   );
 }
